@@ -1,10 +1,11 @@
 {
   "type": "echostorage:echo_chest_upgrade",
   "category": "misc",
+  "group": "deep_echo_chest",
   "pattern": [
-    " S ",
-    "SCS",
-    " S "
+    "S",
+    "C",
+    "S"
   ],
   "key": {
     "S": { "item": "minecraft:echo_shard" },
